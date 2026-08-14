@@ -1,7 +1,5 @@
 # LiberIDE
 
-**Liberation + IDE**
-
 ## What We Stand For
 
 - **100% Open Source** — every line of code is free and auditable
